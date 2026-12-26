@@ -1,13 +1,13 @@
 {
   "name": "Sridhar's Growth Tracker",
-  "short_name": "Growth Tracker",
-  "description": "One-tap personal growth & satsang time tracker",
+  "short_name": "Growth",
+  "description": "Calm daily tracker for Satsang, Swadhyay, Puja, Physics Study, and personal goals.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
   "orientation": "portrait",
-  "background_color": "#0b1120",
-  "theme_color": "#0b1120",
   "icons": [
     {
       "src": "./icon-192.png",
