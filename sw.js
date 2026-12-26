@@ -1,10 +1,33 @@
-const CACHE_NAME = 'sridhar-growth-v5';
+const CACHE_NAME = 'sridhar-growth-v6';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) =>
-      cache.addAll(['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png']).catch(() => {})
+      cache.addAll([
+        './',
+        './index.html',
+        './manifest.json',
+        './icon-192.png',
+        './icon-512.png',
+        './scriptures/vach-gi.json',
+        './scriptures/vach-sarangpur.json',
+        './scriptures/vach-kariyani.json',
+        './scriptures/vach-loya.json',
+        './scriptures/vach-panchala.json',
+        './scriptures/vach-gii.json',
+        './scriptures/vach-vartal.json',
+        './scriptures/vach-amdavad.json',
+        './scriptures/vach-giii.json',
+        './scriptures/vach-additional.json',
+        './scriptures/vato-p1.json',
+        './scriptures/vato-p2.json',
+        './scriptures/vato-p3.json',
+        './scriptures/vato-p4.json',
+        './scriptures/vato-p5.json',
+        './scriptures/vato-p6.json',
+        './scriptures/vato-p7.json',
+      ]).catch(() => {})
     )
   );
 });
