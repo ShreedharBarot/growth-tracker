@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sridhar-growth-v20';
+const CACHE_NAME = 'sridhar-growth-v21';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
