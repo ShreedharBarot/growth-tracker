@@ -1,6 +1,6 @@
 {
-  "name": "Sridhar's Growth Tracker",
-  "short_name": "Growth",
+  "name": "ThatApp",
+  "short_name": "ThatApp",
   "description": "Calm daily tracker for Satsang, Swadhyay, Puja, Physics Study, and personal goals.",
   "start_url": "./",
   "scope": "./",

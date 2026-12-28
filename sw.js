@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sridhar-growth-v26';
+const CACHE_NAME = 'sridhar-growth-v27';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -23,6 +23,7 @@ self.addEventListener('install', (event) => {
         './scriptures/vach-amdavad.json',
         './scriptures/vach-giii.json',
         './scriptures/vach-additional.json',
+        './scriptures/vachanamrut_summaries.json',
         './scriptures/vato-p1.json',
         './scriptures/vato-p2.json',
         './scriptures/vato-p3.json',
