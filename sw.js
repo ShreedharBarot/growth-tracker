@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sridhar-growth-v12';
+const CACHE_NAME = 'sridhar-growth-v13';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -10,6 +10,9 @@ self.addEventListener('install', (event) => {
         './manifest.json',
         './icon-192.png',
         './icon-512.png',
+        './images/swamiji/darshan-1.webp',
+        './images/swamiji/darshan-2.webp',
+        './images/swamiji/darshan-3.webp',
         './scriptures/vach-gi.json',
         './scriptures/vach-sarangpur.json',
         './scriptures/vach-kariyani.json',
